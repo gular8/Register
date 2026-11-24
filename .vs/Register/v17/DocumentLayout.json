@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|c:\\users\\msi\\onedrive\\desktop\\register\\register\\registrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|solutionrelative:register\\registrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|c:\\users\\msi\\onedrive\\desktop\\register\\register\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|solutionrelative:register\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|c:\\users\\msi\\onedrive\\desktop\\register\\register\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|solutionrelative:register\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|c:\\users\\msi\\onedrive\\desktop\\register\\register\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AA4B36-9AB6-4D77-9F57-E47ABD68C18B}|Register\\Register.csproj|solutionrelative:register\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegistrationManager.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\RegistrationManager.cs",
+              "RelativeDocumentMoniker": "Register\\RegistrationManager.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\RegistrationManager.cs",
+              "RelativeToolTip": "Register\\RegistrationManager.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:38:34.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\Member.cs",
+              "RelativeDocumentMoniker": "Register\\Member.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\Member.cs",
+              "RelativeToolTip": "Register\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:38:12.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\User.cs",
+              "RelativeDocumentMoniker": "Register\\User.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\User.cs",
+              "RelativeToolTip": "Register\\User.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAiwHkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:37:49.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\Program.cs",
+              "RelativeDocumentMoniker": "Register\\Program.cs",
+              "ToolTip": "C:\\Users\\MSI\\OneDrive\\Desktop\\Register\\Register\\Program.cs",
+              "RelativeToolTip": "Register\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T19:31:24.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

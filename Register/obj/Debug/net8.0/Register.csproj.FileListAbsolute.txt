@@ -1,0 +1,14 @@
+C:\Users\MSI\OneDrive\Desktop\Register\Register\bin\Debug\net8.0\Register.exe
+C:\Users\MSI\OneDrive\Desktop\Register\Register\bin\Debug\net8.0\Register.deps.json
+C:\Users\MSI\OneDrive\Desktop\Register\Register\bin\Debug\net8.0\Register.runtimeconfig.json
+C:\Users\MSI\OneDrive\Desktop\Register\Register\bin\Debug\net8.0\Register.dll
+C:\Users\MSI\OneDrive\Desktop\Register\Register\bin\Debug\net8.0\Register.pdb
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.AssemblyInfoInputs.cache
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.AssemblyInfo.cs
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.csproj.CoreCompileInputs.cache
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.dll
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\refint\Register.dll
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.pdb
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\Register.genruntimeconfig.cache
+C:\Users\MSI\OneDrive\Desktop\Register\Register\obj\Debug\net8.0\ref\Register.dll
